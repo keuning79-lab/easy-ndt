@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://keuning79-lab.github.io/easy-ndt/sitemap.txt
