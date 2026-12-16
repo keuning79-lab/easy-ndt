@@ -1,0 +1,9 @@
+BASE/index.html
+BASE/stories.html
+BASE/basics-1.html
+BASE/basics-2.html
+BASE/basics-3.html
+BASE/basics-4.html
+BASE/basics-5.html
+BASE/basics-6.html
+BASE/basics-7.html
