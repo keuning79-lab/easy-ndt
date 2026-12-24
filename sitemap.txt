@@ -1,5 +1,6 @@
-https://keuning79-lab.github.io/easy-ndt/index.html
+https://keuning79-lab.github.io/easy-ndt/
 https://keuning79-lab.github.io/easy-ndt/stories.html
+https://keuning79-lab.github.io/easy-ndt/ko.html
 https://keuning79-lab.github.io/easy-ndt/basics-1.html
 https://keuning79-lab.github.io/easy-ndt/basics-2.html
 https://keuning79-lab.github.io/easy-ndt/basics-3.html
@@ -15,3 +16,8 @@ https://keuning79-lab.github.io/easy-ndt/basics-12.html
 https://keuning79-lab.github.io/easy-ndt/basics-13.html
 https://keuning79-lab.github.io/easy-ndt/basics-14.html
 https://keuning79-lab.github.io/easy-ndt/basics-15.html
+https://keuning79-lab.github.io/easy-ndt/story-kielland.html
+https://keuning79-lab.github.io/easy-ndt/story-seongsu-bridge.html
+https://keuning79-lab.github.io/easy-ndt/story-aloha-243.html
+https://keuning79-lab.github.io/easy-ndt/story-united-232.html
+https://keuning79-lab.github.io/easy-ndt/story-delta-1288.html
